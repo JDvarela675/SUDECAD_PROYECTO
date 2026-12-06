@@ -1,37 +1,37 @@
 ﻿@model IEnumerable<MCon>
 @{
+    ViewData["Title"] = "Consultas Médicas";
 }
+
 <body style="background-color: #0F172A; color: #F8FAFC;">
-    <div class="container">
+    <div class="container py-4">
         <h1>Consultas Médicas</h1>
-        <a asp-controller="Home" asp-action="NuevaConsulta" class="btn btn-primary">Nueva Consulta</a>
-        <table class="table table-dark table-striped" style="--bs-table-bg:#1E293B; --bs-table-striped-bg:#172033; --bs-table-border-color:#334155; --bs-table-color:#E2E8F0;">
-            <thead>
-                <tr>
-                    <th scope="col">ID</th>
-                    <th scope="col">Estudiante</th>
-                    <th scope="col">Fecha</th>
-                    <th scope="col">Hora</th>
-                   
+        <div class="d-flex justify-content-end mb-3">
+            <a asp-controller="Home" asp-action="NuevaConsulta" class="btn btn-md text-white" style="background-color: #253a69;">Nueva Consulta</a>
+        </div>
 
-              
-                </tr>
-            </thead>
-            <tbody>
-                @foreach (MCon mc in Model)
-                {
+        <div class="table-responsive">
+            <table class="table table-dark table-striped align-middle mb-0" style="--bs-table-bg:#1E293B; --bs-table-striped-bg:#172033; --bs-table-border-color:#334155; --bs-table-color:#E2E8F0;">
+                <thead>
                     <tr>
-                        <td>@mc.NumeroCuenta</td>
-                        <td>@mc.Estudiante</td>
-                        <td>@mc.Fecha</td>
-                        <td>@mc.Hora</td>
-                        <td class="d-flex gap-2">
-                     
+                        <th scope="col">ID</th>
+                        <th scope="col">Estudiante</th>
+                        <th scope="col">Fecha</th>
+                        <th scope="col">Hora</th>
                     </tr>
-                }
-            </tbody>
-
-        </table>
-
+                </thead>
+                <tbody>
+                    @foreach (MCon mc in Model)
+                    {
+                        <tr>
+                            <td>@mc.NumeroCuenta</td>
+                            <td>@mc.Estudiante</td>
+                            <td>@mc.Fecha.ToString("dd/MM/yyyy")</td>
+                            <td>@mc.Hora</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
     </div>
 </body>
