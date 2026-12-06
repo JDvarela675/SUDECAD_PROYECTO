@@ -1,0 +1,46 @@
+﻿@model Proyecto_Diseño.Models.MCon
+@{
+    ViewData["Title"] = "Nueva Consulta";
+}
+
+<div class="container py-4">
+    <div class="mb-5">
+        <h1 class="mb-1">Nueva Consulta Médica</h1>
+        <p class="text-muted mb-0">Completa los datos del estudiante para registrar la consulta</p>
+    </div>
+
+    <form asp-controller="Home" asp-action="Crear" method="post" class="row g-4">
+        <div class="col-12 col-md-6">
+            <label asp-for="NumeroCuenta" class="form-label fw-semibold">Número de cuenta</label>
+            <input type="text" asp-for="NumeroCuenta" maxlength="11" class="form-control form-control-lg"
+                   style="background-color: #d1d5db; border: none;" placeholder="Ej. 20232000646" required />
+        </div>
+
+        <div class="col-12 col-md-6">
+            <label asp-for="Estudiante" class="form-label fw-semibold">Estudiante</label>
+            <input type="text" asp-for="Estudiante" maxlength="100" class="form-control form-control-lg"
+                   style="background-color: #d1d5db; border: none;" placeholder="Nombre completo" required />
+        </div>
+
+        <div class="col-12 col-md-6">
+            <label asp-for="Fecha" class="form-label fw-semibold">Fecha</label>
+            <input type="date" asp-for="Fecha" class="form-control form-control-lg"
+                   style="background-color: #d1d5db; border: none;" required />
+        </div>
+
+        <div class="col-12 col-md-6">
+            <label asp-for="Hora" class="form-label fw-semibold">Hora</label>
+            <input type="time" asp-for="Hora" step="1" class="form-control form-control-lg"
+                   style="background-color: #d1d5db; border: none;" required />
+        </div>
+
+        <div class="col-12 mt-5 pt-2 d-flex justify-content-end gap-3">
+            <button type="submit" class="btn btn-md px-4 fw-semibold text-white"
+                    style="background-color: #253a69; border: none;">
+                Guardar
+            </button>
+            <a asp-controller="Home" asp-action="Consultas" class="btn btn-md px-4 fw-semibold text-dark"
+               style="background-color: #facc15; border: none;">Cancelar</a>
+        </div>
+    </form>
+</div>

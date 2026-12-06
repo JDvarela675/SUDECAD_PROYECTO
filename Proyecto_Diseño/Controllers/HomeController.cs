@@ -25,6 +25,19 @@ namespace Proyecto_Diseño.Controllers
             return View("Consultas", MC);
         }
 
+        public IActionResult NuevaConsulta()
+        {
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Crear(MCon mc)
+        {
+            NewFolder.Scons cons = new NewFolder.Scons();
+            cons.Insertar(mc);
+            return RedirectToAction("Consultas");
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
