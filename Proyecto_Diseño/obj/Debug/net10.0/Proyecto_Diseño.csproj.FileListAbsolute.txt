@@ -209,7 +209,6 @@ C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\scopedcss\Views\Sh
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\scopedcss\bundle\Proyecto_Diseño.styles.css
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\scopedcss\projectbundle\Proyecto_Diseño.bundle.scp.css
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\joijmf15b8-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\wqsld1iqh9-{0}-opxug6psiz-opxug6psiz.gz
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\7wrtqk89no-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\xcia7vjx5j-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\cjd2u0s3fz-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -288,3 +287,4 @@ C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\refint\Proyecto_Di
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\Proyecto_Diseño.pdb
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\Proyecto_Diseño.genruntimeconfig.cache
 C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\ref\Proyecto_Diseño.dll
+C:\Github\SUDECAD_PROYECTO\Proyecto_Diseño\obj\Debug\net10.0\compressed\wqsld1iqh9-{0}-955ooz7wxm-955ooz7wxm.gz
