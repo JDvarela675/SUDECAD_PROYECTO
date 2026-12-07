@@ -6,16 +6,7 @@
 <body style="background-color: #0F172A; color: #F8FAFC;">
     <div class="container py-4">
         <h1>Consultas Médicas</h1>
-        <br />
-
-        <div class="d-flex justify-content-between align-items-center mb-3">
-
-            <form asp-controller="Home" asp-action="Consultas" method="get" class="d-flex gap-2">
-                <input type="text" name="buscar" class="form-control" placeholder="Buscar cuenta o fecha..." style="width: 240px;" />
-                <button type="submit" class="btn btn-secondary">Buscar</button>
-                <a asp-controller="Home" asp-action="Consultas" class="btn btn-secondary">Limpiar</a>
-            </form>
-
+        <div class="d-flex justify-content-end mb-3">
             <a asp-controller="Home" asp-action="NuevaConsulta" class="btn btn-md text-white" style="background-color: #253a69;">Nueva Consulta</a>
         </div>
 

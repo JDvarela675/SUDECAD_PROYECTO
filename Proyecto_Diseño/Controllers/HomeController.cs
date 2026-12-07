@@ -16,19 +16,11 @@ namespace Proyecto_Diseño.Controllers
             return View();
         }
 
-        public IActionResult Consultas(string? buscar)
+        public IActionResult Consultas()
         {
             NewFolder.Scons cons = new NewFolder.Scons();//la carpeta donde se encuentra la clase Scons, no se porque el c# no me deja ponerle el nombre a la carpeta  XD
             IEnumerable<Models.MCon> MC;
-
-            if (!string.IsNullOrWhiteSpace(buscar))
-            {
-                MC = cons.Buscar(buscar);
-            }
-            else
-            {
-                MC = cons.Seleccionar();
-            }
+            MC = cons.Seleccionar();
 
             return View("Consultas", MC);
         }
