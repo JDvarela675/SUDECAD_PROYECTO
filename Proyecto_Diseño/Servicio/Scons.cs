@@ -23,13 +23,7 @@ namespace Proyecto_Diseño.NewFolder
         {
             using (Microsoft.Data.SqlClient.SqlConnection con = new Microsoft.Data.SqlClient.SqlConnection(cadena))
             {
-                con.Execute(insertar, new
-                {
-                    obj.NumeroCuenta,
-                    obj.Estudiante,
-                    Fecha = obj.Fecha.Date,
-                    obj.Hora
-                });
+                con.Execute(insertar, obj);
             }
         }
     }

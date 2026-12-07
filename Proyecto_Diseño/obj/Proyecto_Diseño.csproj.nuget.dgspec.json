@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Github\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj": {}
+    "C:\\Users\\jdvar\\OneDrive\\Desktop\\sistemas\\diseño\\proyecto_diseño\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj": {}
   },
   "projects": {
-    "C:\\Github\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj": {
+    "C:\\Users\\jdvar\\OneDrive\\Desktop\\sistemas\\diseño\\proyecto_diseño\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Github\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj",
+        "projectUniqueName": "C:\\Users\\jdvar\\OneDrive\\Desktop\\sistemas\\diseño\\proyecto_diseño\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj",
         "projectName": "Proyecto_Diseño",
-        "projectPath": "C:\\Github\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj",
-        "packagesPath": "C:\\Users\\arlet\\.nuget\\packages\\",
-        "outputPath": "C:\\Github\\SUDECAD_PROYECTO\\Proyecto_Diseño\\obj\\",
+        "projectPath": "C:\\Users\\jdvar\\OneDrive\\Desktop\\sistemas\\diseño\\proyecto_diseño\\SUDECAD_PROYECTO\\Proyecto_Diseño\\Proyecto_Diseño.csproj",
+        "packagesPath": "C:\\Users\\jdvar\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jdvar\\OneDrive\\Desktop\\sistemas\\diseño\\proyecto_diseño\\SUDECAD_PROYECTO\\Proyecto_Diseño\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\arlet\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\jdvar\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -45,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -80,7 +80,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
