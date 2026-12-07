@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Iniciar Sesión";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-sm-8 col-md-5">
+            <h1 class="mb-1">Iniciar Sesión</h1>
+            <p class="text-muted mb-4">Ingresa con tu usuario de doctor o recepcionista</p>
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger py-2">@ViewBag.Error</div>
+            }
+
+            <form asp-controller="Home" asp-action="Login" method="post" class="row g-3">
+                <div class="col-12">
+                    <label for="usuario" class="form-label fw-semibold">Usuario</label>
+                    <input type="text" id="usuario" name="usuario" class="form-control form-control-lg"
+                           style="background-color: #d1d5db; border: none;" placeholder="doctor o recepcionista" required />
+                </div>
+
+                <div class="col-12">
+                    <label for="contraseña" class="form-label fw-semibold">Contraseña</label>
+                    <input type="password" id="contraseña" name="contraseña" class="form-control form-control-lg"
+                           style="background-color: #d1d5db; border: none;" placeholder="••••••••" required />
+                </div>
+
+                <div class="col-12 pt-3 d-flex justify-content-end">
+                    <button type="submit" class="btn btn-md px-4 fw-semibold text-white"
+                            style="background-color: #253a69; border: none;">
+                        Entrar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -6,8 +6,40 @@ namespace Proyecto_Diseño.Controllers
 {
     public class HomeController : Controller
     {
+        private static readonly Dictionary<string, string> _usuarios = new(StringComparer.OrdinalIgnoreCase)
+        {
+            ["doctor"] = "1234",
+            ["recepcionista"] = "1234"
+        };
+
+        public IActionResult Login() => View();
+
+        [HttpPost]
+        public IActionResult Login(string usuario, string contraseña)
+        {
+            if (!string.IsNullOrWhiteSpace(usuario) &&
+                _usuarios.TryGetValue(usuario.Trim(), out var clave) &&
+                clave == contraseña)
+            {
+                HttpContext.Session.SetString("Usuario", usuario.Trim().ToLower());
+                return RedirectToAction("consultas");
+            }
+
+            ViewBag.Error = "Credenciales inválidas.";
+            return View();
+        }
+
+        public IActionResult Logout()
+        {
+            HttpContext.Session.Clear();
+            return RedirectToAction("Login");
+        }
+
         public IActionResult Index()
         {
+            if (HttpContext.Session.GetString("Usuario") == null)
+                return RedirectToAction("Login");
+
             return View();
         }
 
