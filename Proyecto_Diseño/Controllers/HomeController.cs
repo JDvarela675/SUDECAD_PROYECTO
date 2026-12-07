@@ -38,6 +38,11 @@ namespace Proyecto_Diseño.Controllers
             return RedirectToAction("Consultas");
         }
 
+        public IActionResult Expedientes()
+        {
+            return View();
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
