@@ -19,6 +19,19 @@ namespace Proyecto_Diseño.NewFolder
             }
         }
 
+        public IEnumerable<Models.MCon> Buscar(string buscar)
+        {
+            using (Microsoft.Data.SqlClient.SqlConnection con = new Microsoft.Data.SqlClient.SqlConnection(cadena))
+            {
+                string sql = @"select * from Consulta
+                                where NumeroCuenta like @buscar
+                                or convert(varchar(10), Fecha, 103) like @buscar
+                                or convert(varchar(10), Fecha, 120) like @buscar";
+
+                return con.Query<Models.MCon>(sql, new { buscar = $"%{buscar.Trim()}%" }).ToList();
+            }
+        }
+
         public void Insertar(MCon obj)
         {
             using (Microsoft.Data.SqlClient.SqlConnection con = new Microsoft.Data.SqlClient.SqlConnection(cadena))
